@@ -1,3 +1,5 @@
+![banner](docs/banner.png)
+
 # Job Catalog
 
 **899 curated job-search sources in 18 categories** — job boards, remote-first
