@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+_work/
+old_versions/
+reports/
+*.bak
+*.bak-*
+*.tar.gz
+.DS_Store
+
+# local app data (personal, never publish)
+app/workspace.json
+app/workspace.json.tmp
+app/resumes/
