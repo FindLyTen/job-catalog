@@ -27,7 +27,7 @@ machines (AI agents). Focus: Moldova / EU market, entry to middle level. Everyth
   possible and must not be attempted. (verify: how commits are published now)
 
 ## Server copy (VPS1)
-- Tailscale IP 100.97.181.59, folder `/root/job-catalog`, synced to `3baa218` on 2026-10-28.
+- Tailscale IP 100.97.181.59, folder `/root/projects/job-applyer/catalog`, synced to `3baa218` on 2026-10-28.
 - `job-catalog.service` exists but is OFF (disabled 2026-10-28); not in the server backup list.
 - No SSH from the PC (removed on purpose 2026-10-28). File transport = Taildrop only.
 - Server-side work is limited to: placing files, task board, read-only checks.

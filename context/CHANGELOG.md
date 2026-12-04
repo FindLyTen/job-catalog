@@ -23,6 +23,6 @@
 - 20 of 136 old-only sources restored after a link check; 76 dead, 26 unchecked,
   13 same-name left out.
 - Personal data removed from app/api.py.
-- Server copy /root/job-catalog synced to commit 3baa218.
+- Server copy /root/projects/job-applyer/catalog synced to commit 3baa218.
 - Temporary SSH key removed; SSH access PC -> VPS1 closed on purpose.
 - job-catalog.service disabled and stopped (owner's decision).

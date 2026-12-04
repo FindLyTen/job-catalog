@@ -25,7 +25,7 @@
 - 2026-10-28 20 of 136 old-only sources restored after a link check; 76 dead, 26 unchecked,
   13 same-name left out.
 - 2026-10-28 personal data removed from app/api.py (current version).
-- 2026-10-28 server copy /root/job-catalog synced to commit 3baa218.
+- 2026-10-28 server copy /root/projects/job-applyer/catalog synced to commit 3baa218.
 - 2026-10-28 temporary SSH key removed; SSH access PC -> VPS1 closed on purpose.
 - 2026-10-29 GitHub Pages enabled (page verified live from the PC on 2026-10-30).
 - 2026-10-29 work split agreed: ZCode builds on the PC; the VPS1 terminal only places files,

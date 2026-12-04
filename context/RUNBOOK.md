@@ -2,7 +2,7 @@
 
 ## Where things live
 - PC project: `F:\job_catalog` (work files in `_work\`, reports in `reports\`, tools in `tools\`).
-- Server VPS1: Tailscale `100.97.181.59`, folder `/root/job-catalog`.
+- Server VPS1: Tailscale `100.97.181.59`, folder `/root/projects/job-applyer/catalog`.
 - Public page: https://findlyten.github.io/job-catalog/catalog.html
 
 ## Check the public page
