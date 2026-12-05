@@ -5,8 +5,9 @@ A public catalog of 899 job-search sources in 18 categories, readable by humans 
 machines (AI agents). Focus: Moldova / EU market, entry to middle level. Everything is public.
 
 ## Repository
-- GitHub: `FindLyTen/job-catalog`, branch `main`, HEAD `3baa218` (verified live 2026-10-30).
+- GitHub: `FindLyTen/job-catalog`, branch `main`, HEAD `fa98e61` (2026-11-19; verified via gh 2026-12-05).
 - GitHub Pages (enabled 2026-10-29): https://findlyten.github.io/job-catalog/catalog.html
+  — returns 404 since at least 2026-12-04 (whole FindLyTen profile 404 to anonymous users; see STATUS).
 - Raw data for consumers: https://raw.githubusercontent.com/FindLyTen/job-catalog/main/data.json
 
 ## Key files (repo root)
@@ -27,7 +28,7 @@ machines (AI agents). Focus: Moldova / EU market, entry to middle level. Everyth
   possible and must not be attempted. (verify: how commits are published now)
 
 ## Server copy (VPS1)
-- Tailscale IP 100.97.181.59, folder `/root/projects/job-applyer/catalog`, synced to `3baa218` on 2026-10-28.
+- Tailscale IP 100.97.181.59, folder `/root/projects/job-applyer/catalog`, at `3baa218` (synced 2026-10-28; remote main is 4 commits ahead).
 - `job-catalog.service` exists but is OFF (disabled 2026-10-28); not in the server backup list.
 - No SSH from the PC (removed on purpose 2026-10-28). File transport = Taildrop only.
 - Server-side work is limited to: placing files, task board, read-only checks.

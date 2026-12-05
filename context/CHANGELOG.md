@@ -26,3 +26,6 @@
 - Server copy /root/projects/job-applyer/catalog synced to commit 3baa218.
 - Temporary SSH key removed; SSH access PC -> VPS1 closed on purpose.
 - job-catalog.service disabled and stopped (owner's decision).
+
+## 2026-12-05 (VPS1 context refresh, by AI)
+- Read-only re-check: Pages URL, raw data.json and github.com/FindLyTen all 404 anonymously (account looks hidden/flagged); remote main now fa98e61, server copy still 3baa218; data.json unchanged; service still off; backup dir moved to /root/_trash-20261204. STATUS/ARCHITECTURE/RUNBOOK updated.

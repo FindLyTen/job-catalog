@@ -3,13 +3,14 @@
 ## Where things live
 - PC project: `F:\job_catalog` (work files in `_work\`, reports in `reports\`, tools in `tools\`).
 - Server VPS1: Tailscale `100.97.181.59`, folder `/root/projects/job-applyer/catalog`.
-- Public page: https://findlyten.github.io/job-catalog/catalog.html
+- Public page: https://findlyten.github.io/job-catalog/catalog.html (404 on 2026-12-04 and 2026-12-05 — see STATUS)
 
 ## Check the public page
 1. Open the URL above.
 2. Expect the counter "899 of 899 shown" and 18 category cards.
 3. Search (e.g. "himalayas" -> 1 result) and filters (category AI & Data -> 32,
    country Germany -> 38, region Europe -> 195) must work. Verified 2026-10-30.
+4. Quick server-side check: `curl -sI <URL> | head -1` must say 200 (was 404 on 2026-12-05).
 
 ## Change the catalog (additive only)
 1. Edit `data.json` (append items; never rename or remove fields).
