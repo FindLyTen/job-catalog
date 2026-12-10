@@ -342,6 +342,17 @@
   "items": [
     {
       "cat": "general",
+      "id": "careerboom",
+      "name": "CareerBoom",
+      "url": "https://careerboom.ai/",
+      "tags": [
+        "Remote",
+        "Global"
+      ],
+      "sub": "global"
+    },
+    {
+      "cat": "general",
       "id": "ua1",
       "name": "Robota.ua",
       "url": "https://robota.ua/",
